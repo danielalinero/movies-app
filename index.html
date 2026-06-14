@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis Películas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Mis Películas</h1>
+        <p>Tu lista personal de películas</p>
+      </header>
+
+      <section class="add-movie" id="add-movie-section">
+        <h2>Añadir película</h2>
+        <form id="add-movie-form">
+          <label for="movie-title">Título</label>
+          <input
+            type="text"
+            id="movie-title"
+            name="title"
+            placeholder="Ej: El padrino"
+            required
+          />
+
+          <label for="movie-year">Año (opcional)</label>
+          <input
+            type="number"
+            id="movie-year"
+            name="year"
+            placeholder="Ej: 1972"
+            min="1888"
+            max="2100"
+          />
+
+          <button type="submit">Añadir película</button>
+        </form>
+      </section>
+
+      <section class="movie-list" id="movie-list">
+        <h2>Tu lista</h2>
+        <p class="empty-message" id="empty-message">
+          Aún no hay películas. Añade la primera arriba.
+        </p>
+        <ul id="movies-container" hidden></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
